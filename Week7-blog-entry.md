@@ -1,4 +1,4 @@
-### Week 6 experiments
+### Week 7 experiments
 
 Working with NodeJS, and User login session
 
